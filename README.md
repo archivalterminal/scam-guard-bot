@@ -1,2 +1,3 @@
-# scam-guard-bot
-Telegram bot for scam &amp; phishing checks
+# Scam Guard Bot
+
+Telegram bot for checking scam and phishing links.
